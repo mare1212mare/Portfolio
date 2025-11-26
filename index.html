@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigacija -->
+  <header id="header">
+    <nav class="nav">
+      <div class="logo">Port<span>folio</span></div>
+          <div class="burger" id="burger" aria-label="Otvori meni" aria-expanded="false">
+          <span></span><span></span><span></span>
+      </div>
+
+      <div class="links" id="links" role="menu">
+        <a href="#pocetna" class="active">Početna</a>
+        <a href="#o-meni">O meni</a>
+        <a href="#projekti">Projekti</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero tekst -->
+  <section id="pocetna" class="section hero">
+    <div class="hero-inner">
+    <!-- Leva strana: ime i tekst -->
+    <div class="hero-left">
+      <h2 class="side-name">Marko Kostić</h2>
+      <span class="welcome">Dobrodošao na moj portfolio</span>
+      <h1 class="title">
+        Ja sam <span class="accent">fotograf, videograf i web dizajner</span>.
+      </h1>
+    </div>
+
+    <!-- Desna strana: slika -->
+    <div class="hero-right">
+      <img src="img/portret.png" alt="Portret Marka Kostića" />
+    </div>
+  </div>
+
+  <!-- Dugme ispod teksta i slike -->
+  <div class="hero-cta">
+    <a class="cta" href="#projekti">Pogledaj projekte</a>
+  </div>
+</section>
+
+  <!-- Fileri za navigaciju -->
+  <section id="o-meni"><h2  class="o-meni">O meni</h2>
+   <h2>Zdravo, ja sam Marko Kostić.</h2>
+   <img src="img/Mare poster 600px.png" alt="Poster Mare">
+      <p>Kroz objektiv kamere, pričam priče i kreiram vizuelni svet. Kao fotograf i videograf, beležim trenutke, emocije i atmosferu, dok kao web dizajner, te priče prenosim u digitalni prostor. Kroz kombinaciju ovih veština, stvaram kompletan vizuelni identitet – od ideje do finalne realizacije.</p>
+      <p>Dobrodošli u moj portfolio, gde možete istražiti svet koji vidim i stvaram.</p>
+  </section>
+
+  <section id="projekti"><h2  class="projekti">Projekti</h2>
+   <h2>Dobrodošli na moju stranicu sa projektima!</h2>
+       <p>Ovde možete istražiti svet moje kreativnosti kroz različite medije. Pogledajte neke od mojih radova kreiranih u Photoshopu i Illustratoru, kao i odabrane video materijale. Svaki projekat priča svoju priču i odraz je moje posvećenosti i strasti prema vizuelnom dizajnu i videografiji.</p>
+
+    <section class="container">
+      <a href="galerija_photoshop.html" class="card">
+          <div class="top">
+              <img src="img/Ps logo.png" alt="Photoshop Logo" class="logo">
+          </div>
+          <div class="bottom">
+              <h1>Photoshop</h1>
+              <p>Ovde možete pogledati radove kreirane u programu Adobe Photoshop.</p>
+          </div>
+      </a>
+    
+      <a href="galerija_illustrator.html" class="card">
+          <div class="top">
+              <img src="img/Ai logo.png" alt="Ilustrator Logo" class="logo">
+          </div>
+          <div class="bottom">
+              <h1>Illustrator</h1>
+              <p>U ovoj galeriji se nalaze moji vektorski radovi, ilustracije, logotipi i drugi grafički elementi.</p>
+          </div>
+      </a>
+
+  <div class="card">
+    <div class="top">
+      <img src="img/Pr logo.png" alt="Premiere Pro Logo" class="logo">
+    </div>
+    <div class="bottom">
+      <h1>Premiere Pro</h1>
+      <p>Na linku ispod pogledajte moj video materijal.</p>
+    <div class="yt-container">
+      <a href="https://www.youtube.com/@mare1212mare" target="_blank" class="yt-link">
+        <i class="fab fa-youtube"></i>
+      </a>
+      </div>
+    </div>
+  </div>
+  </section>
+</section>
+
+  <!-- Kontakt sekcija -->
+<section id="kontakt" class="kontakt-container">
+    <h2 class="kontakt">Kontakt</h2>
+    <div class="wrapper">
+        <h1>Kontaktirajte me</h1>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Ime i prezime" required>
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <div class="input-box">
+                <input type="email" placeholder="Email" required>
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Naslov poruke" required>
+                <i class="fa-solid fa-pen-to-square"></i>
+            </div>
+            <div class="input-box">
+                <textarea placeholder="Vaša poruka..." required></textarea>
+                <i class="fa-solid fa-message"></i>
+            </div>
+            <button type="submit" class="cta">Pošalji</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">
+    <p>Kontaktiraj me na Instagramu:</p>
+    <a href="https://www.instagram.com/mare_foto_edit" target="_blank">
+      <i class='bx bxl-instagram'></i>
+    </a>
+  </div>
+
+  <div class="footer-center">
+    <p>Pošalji mi email:</p>
+    <a href="mailto:marepriest@gmail.com">marepriest@gmail.com</a>
+  </div>
+
+  <div class="footer-right">
+    <p>Moj broj: <a href="tel:+381606661370">+381 60 666 1370</a></p>
+    <a href="tel:+381606661370">
+      <i class='bx bx-phone'></i>
+    </a>
+  </div>
+</footer>
+
+  <div id="photoshop-gallery" class="modal">
+    <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <div class="gallery-container">
+            <img src="img/Vogue.jpg" alt="Vogue">
+            <img src="img/retus.jpg" alt="retus">
+            <img src="img/Vatican tower.jpg" alt="Vatican tower">
+            <img src="img/F1 poster.jpg" alt="F1 poster">
+            <img src="img/Burger.jpg" alt="burger">
+            <img src="img/Food Menu.jpg" alt="Food menu">
+            <img src="img/Mare tunel.jpg" alt="Mare tunel">
+            <img src="img/New Balance.jpg" alt="New Balance">
+            <img src="img/Pizza.jpg" alt="Pizza">
+            <img src="img/Parfem.jpg" alt="Parfem">
+            <img src="img/Porsche.jpg" alt="Porsche">
+            <img src="img/Mare poster 600px.png" alt="Mare poster">
+            <img src="img/Usluge.jpg" alt="Usluge">
+            <img src="img/Zlatni lanac.jpg" alt="Zlatni lanac">
+            <img src="img/Red tobacco.jpg" alt="Red Tobacco">
+            <img src="img/prezentacija.jpg" alt="prezentacija">
+            <img src="img/dizajn knjige.jpg" alt="dizajn knjige">
+            <img src="img/Red Bull.jpg" alt="Red Bull">
+            </div>
+      </div>
+  </div>
+
+  <div id="illustrator-gallery" class="modal">
+      <div class="modal-content">
+          <span class="close-button">&times;</span>
+          <div class="gallery-container"> 
+            <img src="img/Baby_giraffe.jpg" alt="zirafa">
+            <img src="img/koktel.png" alt="koktel">
+            <img src="img/shooter.png" alt="shooter">
+            <img src="img/Logo Milenkovic.jpg" alt="Milenkovic">
+            <img src="img/list.jpg" alt="list">
+            <img src="img/Clipping_mask.jpg" alt="Clipping_mask">
+            <img src="img/Pokemon kugla.jpg" alt="pokemon kugla">
+            <img src="img/vodene kapi.jpg" alt="vodene kapi">
+            <img src="img/BS Autocar logo.jpg" alt="BS Autocar">
+            <img src="img/Cupavci.jpg" alt="Cupavci">
+            <img src="img/Djerdan logo.jpg" alt="Djerdan">
+            <img src="img/Djika logo.jpg" alt="Djika">
+            <img src="img/Logo trougao.jpg" alt="trougao">
+            <img src="img/Logo siluete.jpg" alt="siluete">
+            <img src="img/Telefon.jpg" alt="Telefon">
+            <img src="img/Dog_Draw.jpg" alt="Dog_Draw">
+            <img src="img/Logo M.jpg" alt="M">
+            <img src="img/More i brod.jpg" alt="more i brod">
+            <img src="img/most na moru.jpg" alt="most na moru">
+            <img src="img/Pustinja.jpg" alt="Pustinja">
+            <img src="img/Sneg.jpg" alt="Sneg">
+            <img src="img/Sundjer Bob.jpg" alt="Sundjer Bob">
+            <img src="img/Andjela vizit karta.jpg" alt="Andjela">
+            <img src="img/vizit karta moler.jpg" alt="moler">
+            <img src="img/Zalazak sunca.jpg" alt="Zalazak">
+          </div>
+      </div>
+  </div>
+
+  <div id="premiere-gallery" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div class="gallery-container">
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Andrej 2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Zamak 2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Tom Tailor 1.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Tom Tailor.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Varmen.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="gallery-item">
+          <video controls>
+            <source src="Video/Vl spot.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-item">
+          <video controls>
+            <source src="Video/Zamak.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-item">
+          <video controls>
+            <source src="Video/Andrej Team.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-item">
+          <video controls>
+            <source src="Video/Automobil earth zoom.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-item">
+          <video controls>
+            <source src="Video/Automobil.mp4" type="video/mp4">
+          </video>
+          <div class="gallery-item">
+          <video controls>
+            <source src="Video/Stajkovce turnir.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
